@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://justine1244e.github.io/justine1244e-website/sitemap.xml
